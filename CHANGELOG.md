@@ -3,6 +3,22 @@
 Cambios de la traducción al español, en lenguaje de usuario. Una entrada por versión publicada
 (el número coincide con la versión del juego). Lo más reciente arriba.
 
+## 0.2.6435.27822
+
+- Traducción actualizada a la versión **6435** del juego (**The Low Orbit Update**), con todo el
+  contenido nuevo en español:
+  - **Forja**: el nuevo horno avanzado de gravedad cero, con sus pasos de forjado para duplicar
+    la producción de superaleaciones.
+  - **Bahía de Carga Orbital**: para lanzar contenedores de suministros desde la órbita a
+    cualquier punto del planeta.
+  - **Torres de Microondas** (Orbital y Terrestre): para llevar energía y datos entre tu estación
+    orbital y tu base en tierra, con todos sus mensajes de enlace.
+  - **Módulo de Tripulación**: su kit y los mensajes de su atmósfera.
+  - Mensajes nuevos al tender cable y enlazar torres, estados médicos (curación criogénica, vida
+    suspendida, aturdimiento…), saneamiento y Fuerza G.
+  - Descripciones nuevas de valores lógicos para la programación IC10.
+- Actualizada la descripción del Contenedor de Entrega de Carga y corregido «Masa de Carga».
+
 ## 0.2.6429.27802
 
 - Traducción actualizada a la versión **6429** del juego (**The Terrain Performance Update**):

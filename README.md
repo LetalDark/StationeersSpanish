@@ -1,6 +1,6 @@
 Spanish for Stationeers.
 Traducción mejorada con Claude para subir la calidad. Cualquier error, por favor, comunicadlo en los comentarios.
-Compatible con la versión del juego: 0.2.6429.27802
+Compatible con la versión del juego: 0.2.6435.27822
 Proyecto en GitHub: https://github.com/LetalDark/StationeersSpanish
 
 Hay dos maneras de activarlo.

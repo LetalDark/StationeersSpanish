@@ -4652,6 +4652,15 @@ RobotMode.None = 6 = Estado asignado automático, se muestra cuando los espacios
   <Description />
 </RecordThing>
 <RecordThing>
+  <Key>ItemKitForge</Key>
+  <Value>Kit (Forja)</Value>
+</RecordThing>
+<RecordThing>
+  <Key>StructureForge</Key>
+  <Value>Forja</Value>
+  <Description>La Forja requiere un entorno de gravedad cero para funcionar. Duplica (x2) la eficiencia de la producción de superaleaciones cuando se siguen correctamente los pasos de forjado. Cuando la forja alcance el rango de temperatura y presión correcto para la aleación, tira de la palanca de avance. Entonces los indicadores de rango de temperatura y presión mostrarán el siguiente objetivo de la forja. Hay que llevar la Forja a ese paso y después tirar de la Palanca de Avance para pasar al siguiente. Cuando se cumplan todos los pasos, las cuatro luces indicadoras se pondrán azules y se aplicará la eficiencia de salida x2. Si te sales de la ventana de temperatura o presión de la aleación, el proceso de forjado se reiniciará.</Description>
+</RecordThing>
+<RecordThing>
   <Key>ItemStelliteIngot</Key>
   <Value>Lingote (Estelita)</Value>
 </RecordThing>
@@ -9275,6 +9284,20 @@ La torre terminal cuenta como un tramo de cable súper pesado, de modo que todo 
 Tiene un único nodo, que admite un tramo de {THING:ItemCableCoilSuperHeavy}. Una torre terminal no puede enlazar directamente con otra torre terminal; el tramo tiene que pasar por al menos una {THING:StructurePowerPylon}.</Description>
     </RecordThing>
     <RecordThing>
+      <Key>StructurePowerPylonMicrowaveGround</Key>
+      <Value>Torre de Microondas Terrestre</Value>
+      <Description>Las torres de microondas sirven para transmitir energía y datos entre una estación terrestre y una estación orbital. Igual que las torres eléctricas, las torres de microondas unen y fusionan dos redes de cable, de modo que puedes comunicarte con tu estación orbital o enviar a tierra el exceso de energía solar generada en órbita. La torre de microondas terrestre se construye en la superficie y se enlaza con una {THING:StructurePowerPylonMicrowaveOrbital}; debe tener visión despejada del cielo. Usa el tornillo para fijar el objetivo y después tira de la palanca para activar la conexión. Apagar cualquiera de las dos torres, o bloquear el camino de cualquiera de ellas, rompe el enlace. El objetivo no se puede cambiar mientras la torre esté encendida.</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructurePowerPylonMicrowaveOrbital</Key>
+      <Value>Torre de Microondas Orbital</Value>
+      <Description>Las torres de microondas sirven para transmitir energía y datos entre una estación terrestre y una estación orbital. Igual que las torres eléctricas, las torres de microondas unen y fusionan dos redes de cable, de modo que puedes comunicarte con tu estación orbital o enviar a tierra el exceso de energía solar generada en órbita. Una torre de microondas orbital solo se puede construir en órbita baja y se enlaza con una {THING:StructurePowerPylonMicrowaveGround}; debe tener visión despejada del suelo. Usa el tornillo para fijar el objetivo y después tira de la palanca para activar la conexión. Apagar cualquiera de las dos torres, o bloquear el camino de cualquiera de ellas, rompe el enlace. El objetivo no se puede cambiar mientras la torre esté encendida.</Description>
+    </RecordThing>
+    <RecordThing>
+      <Key>ItemKitPylonMicrowaveOrbital</Key>
+      <Value>Kit (Torre de Microondas Orbital)</Value>
+    </RecordThing>
+    <RecordThing>
       <Key>StructureCableStraightH10Burnt</Key>
       <Value>Cable Quemado (Recto 10)</Value>
     </RecordThing>
@@ -9678,6 +9701,10 @@ Lo que produce el Combustor depende enteramente de lo que se introduzca en él. 
       <Value>Kit (Piezas de Tripulación)</Value>
     </RecordThing>
     <RecordThing>
+      <Key>ItemKitCrewModule</Key>
+      <Value>Kit (Módulo de Tripulación)</Value>
+    </RecordThing>
+    <RecordThing>
       <Key>StructureCrewModuleScreen</Key>
       <Value>Pantalla de Módulo de Tripulación</Value>
     </RecordThing>
@@ -9704,6 +9731,15 @@ Lo que produce el Combustor depende enteramente de lo que se introduzca en él. 
       <Value>Kit (Bahía de Carga Grande)</Value>
     </RecordThing>
     <RecordThing>
+      <Key>ItemKitLargePayloadBay</Key>
+      <Value>Kit (Bahía de Carga Orbital)</Value>
+    </RecordThing>
+    <RecordThing>
+      <Key>StructureLargePayloadBay</Key>
+      <Value>Bahía de Carga Orbital</Value>
+      <Description>La {THING:StructureLargePayloadBay} funciona como punto de acople para el {THING:DynamicPayloadDeliveryContainer}. Usa la {THING:ItemWrench} para acoplar el {THING:DynamicPayloadDeliveryContainer} a la ranura de carga. Establece la ubicación de despliegue configurando con las ruedas las variables lógicas PositionX y PositionZ del dispositivo. Usa la palanca de despliegue (Abrir) para lanzar el {THING:DynamicPayloadDeliveryContainer} a su ubicación de destino. El {THING:DynamicPayloadDeliveryContainer} debe estar soldado y sellado antes de poder lanzarse.</Description>
+    </RecordThing>
+    <RecordThing>
       <Key>StructureRocketLargePayloadBay</Key>
       <Value>Bahía de Carga Grande</Value>
       <Description>La {THING:StructureRocketLargePayloadBay} funciona como punto de acople para el {THING:DynamicPayloadDeliveryContainer}. Establece la ubicación de despliegue configurando las variables lógicas PositionX y PositionZ del dispositivo. Usa la acción de despliegue en el panel de ubicación del cohete para desplegar una carga acoplada. La variable lógica Open debe estar en 1 para iniciar el despliegue de la carga.</Description>
@@ -9725,7 +9761,7 @@ Lo que produce el Combustor depende enteramente de lo que se introduzca en él. 
     <RecordThing>
       <Key>DynamicPayloadDeliveryContainer</Key>
       <Value>Contenedor de Entrega de Carga</Value>
-      <Description>Cuando se acopla a una {THING:StructureRocketLargePayloadBay}, el {THING:DynamicPayloadDeliveryContainer} puede desplegarse en Órbita Baja para soltar suministros en cualquier ubicación del mapa.</Description>
+      <Description>Cuando se acopla a una {THING:StructureRocketLargePayloadBay} o a una {THING:StructureLargePayloadBay}, el {THING:DynamicPayloadDeliveryContainer} puede desplegarse en Órbita Baja para soltar suministros en cualquier ubicación del mapa. Para acoplarlo a la bahía, usa una {THING:ItemWrench}.</Description>
     </RecordThing>
     <RecordThing>
       <Key>StructureFiltrationLiquid</Key>
@@ -10608,6 +10644,30 @@ Todas las tuberías del bastidor deben estar conectadas o la unidad mostrará un
     <Value>{LOCAL:Thing} no tiene carga</Value>
   </Record>
   <Record>
+    <Key>PayloadBayTargetZ</Key>
+    <Value>Objetivo Z &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
+  </Record>
+  <Record>
+    <Key>PayloadBayTargetX</Key>
+    <Value>Objetivo X &lt;color=green&gt;{0} m&lt;/color&gt;</Value>
+  </Record>
+  <Record>
+    <Key>PayloadBayDeploying</Key>
+    <Value>Desplegando</Value>
+  </Record>
+  <Record>
+    <Key>PayloadBayReady</Key>
+    <Value>Listo para desplegar</Value>
+  </Record>
+  <Record>
+    <Key>PayloadBayDropPathBlocked</Key>
+    <Value>La trayectoria de caída está bloqueada</Value>
+  </Record>
+  <Record>
+    <Key>PayloadBayPayloadNotSealed</Key>
+    <Value>La carga debe estar soldada y sellada</Value>
+  </Record>
+  <Record>
     <Key>HeatExchangeFromTo</Key>
     <Value>Intercambiando de {LOCAL:Input1} a {LOCAL:Input2}</Value>
   </Record>
@@ -10710,6 +10770,10 @@ Todas las tuberías del bastidor deben estar conectadas o la unidad mostrará un
   <Record>
     <Key>SlotItemProvidesPower</Key>
     <Value>El {LOCAL:Item} proporciona {LOCAL:Power} de energía</Value>
+  </Record>
+  <Record>
+    <Key>PayloadWeldToOpenClose</Key>
+    <Value>Se requiere una herramienta de soldadura para abrir/cerrar</Value>
   </Record>
   <Record>
     <Key>DeviceOperateMode</Key>
@@ -11138,6 +11202,312 @@ Todas las tuberías del bastidor deben estar conectadas o la unidad mostrará un
   <Record>
     <Key>ActionTarget</Key>
     <Value>Destino</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonPathBlockedTerrain</Key>
+    <Value>El haz de la torre de microondas está bloqueado por el terreno</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonPathBlocked</Key>
+    <Value>El haz de la torre de microondas está bloqueado por {LOCAL:Name}</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonNotInRocket</Key>
+    <Value>No puede construirse dentro de un cohete</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonGroundOnly</Key>
+    <Value>No puede construirse en órbita</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonOrbitOnly</Key>
+    <Value>Solo puede construirse en órbita</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonTargetUnavailable</Key>
+    <Value>{LOCAL:Name} no está disponible</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonNeedsTarget</Key>
+    <Value>Selecciona primero un objetivo</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonNoTargetsAvailable</Key>
+    <Value>No hay torres disponibles como objetivo</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonTargetLocked</Key>
+    <Value>Apágala para cambiar el objetivo</Value>
+  </Record>
+  <Record>
+    <Key>MicrowavePylonNoTarget</Key>
+    <Value>Sin Objetivo</Value>
+  </Record>
+  <Record>
+    <Key>PylonNoConnectionsToUnlink</Key>
+    <Value>No hay conexiones que desenlazar</Value>
+  </Record>
+  <Record>
+    <Key>PylonPathObstructed</Key>
+    <Value>El trazado del cable está obstruido</Value>
+  </Record>
+  <Record>
+    <Key>PylonTerminusNeedsPylon</Key>
+    <Value>Los terminales deben enlazarse a través de una torre</Value>
+  </Record>
+  <Record>
+    <Key>PylonCantConnect</Key>
+    <Value>No se puede conectar</Value>
+  </Record>
+  <Record>
+    <Key>PylonNeedCablesToLink</Key>
+    <Value>Necesitas {LOCAL:Quantity} cables para completar el enlace</Value>
+  </Record>
+  <Record>
+    <Key>PylonStartNodeTooFar</Key>
+    <Value>El nodo de inicio está demasiado lejos</Value>
+  </Record>
+  <Record>
+    <Key>ConnectionLimitReached</Key>
+    <Value>Límite de conexiones alcanzado</Value>
+  </Record>
+  <Record>
+    <Key>PylonUnlink</Key>
+    <Value>Desenlazar</Value>
+  </Record>
+  <Record>
+    <Key>PylonCompleteLink</Key>
+    <Value>Completar Enlace - {LOCAL:Quantity} Cables</Value>
+  </Record>
+  <Record>
+    <Key>PylonStartLink</Key>
+    <Value>Iniciar Enlace</Value>
+  </Record>
+  <Record>
+    <Key>PylonLink</Key>
+    <Value>Enlazar</Value>
+  </Record>
+  <Record>
+    <Key>NoNeedToDrink</Key>
+    <Value>La &lt;color=green&gt;Sed&lt;/color&gt; está desactivada</Value>
+  </Record>
+  <Record>
+    <Key>NoNeedToEat</Key>
+    <Value>El &lt;color=green&gt;Hambre&lt;/color&gt; está desactivada</Value>
+  </Record>
+  <Record>
+    <Key>OrSubstitute</Key>
+    <Value> o {LOCAL:Value}</Value>
+  </Record>
+  <Record>
+    <Key>DeviceNetworkInvalidSpecified</Key>
+    <Value>La red &lt;color=yellow&gt;{LOCAL:NETWORK}&lt;/color&gt; no es válida</Value>
+  </Record>
+  <Record>
+    <Key>RocketActionDeploying</Key>
+    <Value>Desplegando</Value>
+  </Record>
+  <Record>
+    <Key>RocketLowOrbit</Key>
+    <Value>Órbita Baja</Value>
+  </Record>
+  <Record>
+    <Key>DeviceOutputNetworkInvalid</Key>
+    <Value>La red de &lt;color=yellow&gt;Salida&lt;/color&gt; no es válida</Value>
+  </Record>
+  <Record>
+    <Key>UnableToDeploy</Key>
+    <Value>No se puede desplegar</Value>
+  </Record>
+  <Record>
+    <Key>BulkheadMustBeCentered</Key>
+    <Value>Un &lt;color=green&gt;Mamparo de Tripulación&lt;/color&gt; debe colocarse en la columna central del &lt;color=green&gt;Fuselaje&lt;/color&gt;</Value>
+  </Record>
+  <Record>
+    <Key>CableRunNoCoil</Key>
+    <Value>No hay bobina de cable para tender</Value>
+  </Record>
+  <Record>
+    <Key>LoadingScreenDeserializingPylons</Key>
+    <Value>Deserializando torres eléctricas</Value>
+  </Record>
+  <Record>
+    <Key>CableRunLength</Key>
+    <Value>Colocando &lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt; x {LOCAL:Cable} (cuesta &lt;color=yellow&gt;{LOCAL:Cost}&lt;/color&gt; x &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt;)</Value>
+  </Record>
+  <Record>
+    <Key>CableRunNotEnoughCable</Key>
+    <Value>No hay suficiente &lt;color=green&gt;{LOCAL:Coil}&lt;/color&gt; (&lt;color=yellow&gt;{LOCAL:Count}&lt;/color&gt;) para este tendido</Value>
+  </Record>
+  <Record>
+    <Key>CableRunNoValidTarget</Key>
+    <Value>No hay un destino válido para el tendido de cable</Value>
+  </Record>
+  <Record>
+    <Key>CableRunTooLong</Key>
+    <Value>El tendido de cable es demasiado largo</Value>
+  </Record>
+  <Record>
+    <Key>DeviceOutputCrewModule</Key>
+    <Value>Enviará su &lt;color=white&gt;Salida&lt;/color&gt; a {LOCAL:Thing}</Value>
+  </Record>
+  <Record>
+    <Key>ForgeTargetPressure</Key>
+    <Value>Presión {LOCAL:Current} Objetivo {LOCAL:Min} - {LOCAL:Max}</Value>
+  </Record>
+  <Record>
+    <Key>ForgeTargetTemperature</Key>
+    <Value>Temperatura {LOCAL:Current} Objetivo {LOCAL:Min} - {LOCAL:Max}</Value>
+  </Record>
+  <Record>
+    <Key>ForgeAdvance</Key>
+    <Value>Avanzar</Value>
+  </Record>
+  <Record>
+    <Key>ForgeRequiresZeroGravity</Key>
+    <Value>Requiere gravedad cero para funcionar</Value>
+  </Record>
+  <Record>
+    <Key>LogicDescriptionAdvance</Key>
+    <Value>Establécelo en 1 para tirar de la palanca de avance y pasar el proceso a su siguiente etapa.</Value>
+  </Record>
+  <Record>
+    <Key>LogicDescriptionSettingOutput2</Key>
+    <Value>El ajuste de la salida 2.</Value>
+  </Record>
+  <Record>
+    <Key>LogicDescriptionSettingInput2</Key>
+    <Value>El ajuste de la entrada 2.</Value>
+  </Record>
+  <Record>
+    <Key>LogicDescriptionDispenseSlot</Key>
+    <Value>Establécelo en el índice de un objeto almacenado para dispensar solo ese objeto una vez. El dispositivo lo dispensa y después lo restablece a -1. Un valor de -1 significa inactivo.</Value>
+  </Record>
+  <Record>
+    <Key>LogicDescriptionDispense</Key>
+    <Value>El dispositivo dispensará una vez; se usa en modo lógico para dispositivos de exportación.</Value>
+  </Record>
+  <Record>
+    <Key>LogicDescriptionStunDamage</Key>
+    <Value>La cantidad de daño de aturdimiento de la entidad</Value>
+  </Record>
+  <Record>
+    <Key>LogicDescriptionHealthDamage</Key>
+    <Value>La cantidad total de daño de salud de la entidad</Value>
+  </Record>
+  <Record>
+    <Key>GravityDescription</Key>
+    <Value>La aceleración gravitatoria que actúa sobre el cohete, en m/s.</Value>
+  </Record>
+  <Record>
+    <Key>DifficultyCannotDefecateThroughSuit</Key>
+    <Value>&lt;color=yellow&gt;Defecar&lt;/color&gt; a través de un &lt;color=white&gt;Traje&lt;/color&gt; está &lt;color=red&gt;desactivado&lt;/color&gt;</Value>
+  </Record>
+  <Record>
+    <Key>DefecatePacketFull</Key>
+    <Value>Fallo: paquete lleno</Value>
+  </Record>
+  <Record>
+    <Key>DefecateNeedFail</Key>
+    <Value>Fallo: no hay necesidad</Value>
+  </Record>
+  <Record>
+    <Key>DefecateSuitFail</Key>
+    <Value>Fallo: llevas puesto el traje</Value>
+  </Record>
+  <Record>
+    <Key>SanitationPacketFull</Key>
+    <Value>{LOCAL:Thing} está lleno</Value>
+  </Record>
+  <Record>
+    <Key>SoiledDescription</Key>
+    <Value>El entorno actual te expone a &lt;color=orange&gt;agua contaminada&lt;/color&gt;.
+Aléjate o purga tu &lt;color=yellow&gt;traje&lt;/color&gt; para eliminarla.</Value>
+  </Record>
+  <Record>
+    <Key>SoiledHeading</Key>
+    <Value>Entorno Sucio</Value>
+  </Record>
+  <Record>
+    <Key>SanitationDescription</Key>
+    <Value>Necesitas ir al baño pronto: busca un &lt;color=yellow&gt;váter&lt;/color&gt;
+o usa una &lt;color=yellow&gt;bolsa de residuos&lt;/color&gt; para aliviarte; de lo contrario podrías ensuciar tu &lt;color=yellow&gt;traje&lt;/color&gt;.</Value>
+  </Record>
+  <Record>
+    <Key>StunnedHeading</Key>
+    <Value>Aturdimiento Inducido Médicamente</Value>
+  </Record>
+  <Record>
+    <Key>LifeSuspendedDescription</Key>
+    <Value>Los procesos metabólicos están suspendidos.</Value>
+  </Record>
+  <Record>
+    <Key>LifeSuspendedHeader</Key>
+    <Value>Vida Suspendida</Value>
+  </Record>
+  <Record>
+    <Key>StimulantHeading</Key>
+    <Value>Estimulante Inducido Médicamente</Value>
+  </Record>
+  <Record>
+    <Key>CryogenicHealingHeading</Key>
+    <Value>Curación Criogénica</Value>
+  </Record>
+  <Record>
+    <Key>HealingHeading</Key>
+    <Value>Curación Inducida Médicamente</Value>
+  </Record>
+  <Record>
+    <Key>CryoStatusHeading</Key>
+    <Value>Estado</Value>
+  </Record>
+  <Record>
+    <Key>MedicalEffectsDescription</Key>
+    <Value>Los efectos se han inducido artificialmente</Value>
+  </Record>
+  <Record>
+    <Key>UndergoingAcceleration</Key>
+    <Value>Sometido a una fuerte aceleración.</Value>
+  </Record>
+  <Record>
+    <Key>BreathingEfficiency</Key>
+    <Value>Respiración</Value>
+  </Record>
+  <Record>
+    <Key>GForce</Key>
+    <Value>Fuerza G</Value>
+  </Record>
+  <Record>
+    <Key>ForceDefecate</Key>
+    <Value>Forzar Defecación</Value>
+  </Record>
+  <Record>
+    <Key>Inject</Key>
+    <Value>Inyectar</Value>
+  </Record>
+  <Record>
+    <Key>LogicTypeEnergyRadiated</Key>
+    <Value>La energía radiada al entorno en el último tick atmosférico, en Julios, descontado el calentamiento solar. Los valores positivos extraen calor de la atmósfera interna (enfriamiento); los negativos añaden calor.</Value>
+  </Record>
+  <Record>
+    <Key>LogicTypeEnergyConvected</Key>
+    <Value>La energía transferida por convección con el entorno en el último tick atmosférico, en Julios. Los valores positivos extraen calor de la atmósfera interna (enfriamiento); los negativos añaden calor.</Value>
+  </Record>
+  <Record>
+    <Key>LogicTypeTargetNodeType</Key>
+    <Value>Devuelve el NodeType como entero de la ubicación de destino de un cohete</Value>
+  </Record>
+  <Record>
+    <Key>LogicTypeCurrentNodeType</Key>
+    <Value>Devuelve el NodeType como entero de la ubicación actual de un cohete</Value>
+  </Record>
+  <Record>
+    <Key>CrewChairDescription</Key>
+    <Value>Conectado actualmente a {LOCAL:Thing}</Value>
+  </Record>
+  <Record>
+    <Key>CrewChairHeading</Key>
+    <Value>Conexión de Pantalla</Value>
   </Record>
   <Record>
     <Key>ActionSource</Key>
@@ -28649,7 +29019,7 @@ Estado: {LOCAL:StatusValue}</Value>
 </Record>
 <Record>
   <Key>PayloadMass</Key>
-  <Value>Masa de Carga Útil </Value>
+  <Value>Masa de Carga </Value>
 </Record>
 <Record>
   <Key>RocketDryMassTotal</Key>
