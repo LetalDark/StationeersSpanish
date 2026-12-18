@@ -3,6 +3,12 @@
 Cambios de la traducción al español, en lenguaje de usuario. Una entrada por versión publicada
 (el número coincide con la versión del juego). Lo más reciente arriba.
 
+## 0.2.6437.27829
+
+- Traducción actualizada al hotfix **6437** del juego. No trae textos nuevos: se retiran los
+  del **Conector de Cable del Módulo de Tripulación**, que el juego ha eliminado (ahora se usan
+  cables normales entre módulos).
+
 ## 0.2.6435.27822
 
 - Traducción actualizada a la versión **6435** del juego (**The Low Orbit Update**), con todo el

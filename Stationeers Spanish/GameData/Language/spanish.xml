@@ -9434,10 +9434,6 @@ Lo que produce el Combustor depende enteramente de lo que se introduzca en él. 
       <Value>Kit (Pantalla de Módulo de Tripulación)</Value>
     </RecordThing>
     <RecordThing>
-      <Key>ItemKitCrewModuleCableConnector</Key>
-      <Value>Kit (Conector de Cable de Módulo de Tripulación)</Value>
-    </RecordThing>
-    <RecordThing>
       <Key>ItemKitCrewModuleChair</Key>
       <Value>Kit (Silla de Módulo de Tripulación)</Value>
     </RecordThing>
@@ -9693,10 +9689,6 @@ Lo que produce el Combustor depende enteramente de lo que se introduzca en él. 
       <Value>Umbilical (Tripulación)</Value>
     </RecordThing>
     <RecordThing>
-      <Key>StructureCrewModuleCableConnectorB</Key>
-      <Value>Conector de Cable de Módulo de Tripulación B</Value>
-    </RecordThing>
-    <RecordThing>
       <Key>ItemKitCrewParts</Key>
       <Value>Kit (Piezas de Tripulación)</Value>
     </RecordThing>
@@ -9712,10 +9704,6 @@ Lo que produce el Combustor depende enteramente de lo que se introduzca en él. 
       <Key>StructureCrewModuleChair</Key>
       <Value>Silla de Módulo de Tripulación</Value>
       <Description>Asiento para tripular un cohete. Mientras el asiento esté ocupado, el cohete solo podrá viajar entre plataformas de lanzamiento, y solo se podrá abandonar el asiento mientras el cohete esté aterrizado en una de ellas.</Description>
-    </RecordThing>
-    <RecordThing>
-      <Key>StructureCrewModuleCableConnectorA</Key>
-      <Value>Conector de Cable de Módulo de Tripulación A</Value>
     </RecordThing>
     <RecordThing>
       <Key>StructureCrewModule</Key>
